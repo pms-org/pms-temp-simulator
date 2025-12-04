@@ -1,0 +1,13 @@
+target/
+.git/
+.gitignore
+README.md
+.env
+*.log
+.mvn/
+node_modules/
+.DS_Store
+*.tmp
+*.swp
+.vscode/
+.idea/

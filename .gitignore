@@ -1,0 +1,96 @@
+# Spring Boot / Java (Maven & Gradle) .gitignore
+
+# OS
+.DS_Store
+Thumbs.db
+desktop.ini
+.Trashes
+
+# Logs
+*.log
+hs_err_pid*
+spring.log
+
+# Build / artifacts
+target/
+build/
+out/
+*.class
+*.jar
+*.war
+*.ear
+*.nar
+
+# Maven
+dependency-reduced-pom.xml
+buildNumber.properties
+.mvn/timing.properties
+
+# Gradle
+.gradle/
+.gradle-test-kit/
+!gradle/wrapper/gradle-wrapper.jar
+!gradle/wrapper/gradle-wrapper.properties
+
+# IDEs
+.idea/
+*.iml
+.vscode/
+*.sublime-workspace
+*.sublime-project
+*.code-workspace
+.classpath
+.project
+.settings/
+
+# Java cache / metadata
+*.log.*
+*.lock
+*.tmp
+
+# Test / coverage
+test-results/
+jacoco.exec
+coverage/
+.coverage
+htmlcov/
+.pytest_cache/
+
+# Virtual envs / Python artifacts (if mixed repo)
+venv/
+.env
+.venv/
+pip-wheel-metadata/
+
+# Docker / local compose overrides
+.docker/
+docker-compose.override.yml
+docker-compose.local.yml
+
+# Secrets / local config
+.env
+.env.local
+application-*.local.properties
+application-*.local.yml
+credentials/
+secrets.yml
+
+# Containers / binaries
+bin/
+binary/
+*.exe
+*.dll
+*.so
+*.dylib
+
+# Misc
+*.swp
+*~
+*.tmp
+*.seed
+*.pid
+*.gz
+
+# IDE / OS generated duplicates (safe to keep)
+ehthumbs.db
+Thumbs.db
